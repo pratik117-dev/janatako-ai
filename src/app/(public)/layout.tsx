@@ -1,4 +1,5 @@
-import Footer from "@/components/shared/Footer";
+
+import { Footer } from "@/components/shared/Footer";
 import Navbar from "@/components/shared/Navbar";
 
 
@@ -8,10 +9,10 @@ export default function PublicLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <div className="flex min-h-screen w-[95%] mx-auto flex-col">
+    <div className="flex min-h-screen w-screen mx-auto flex-col">
       <Navbar />
       <main className="flex-grow">{children}</main>
-      <Footer />
+      <Footer/>
     </div>
   );
 }
